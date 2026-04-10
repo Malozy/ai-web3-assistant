@@ -1,2 +1,15 @@
-# ai-web3-assistant
-An AI-powered Web3 task assistant that helps users generate daily airdrop and ecosystem activity tasks.
+## Project
+
+AI Web3 Task Assistant built using OpenGradient AI tools.
+
+## How it works
+- User inputs a Web3 question
+- AI generates daily tasks and suggestions
+
+## Tech
+- HTML
+- JavaScript
+- OpenGradient AI API
+
+## Status
+In development
