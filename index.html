@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Web3 Task Assistant</title>
+</head>
+<body>
+
+  <h2>AI Web3 Task Assistant</h2>
+
+  <input id="input" placeholder="Ask what to do in Web3..." />
+  <button onclick="askAI()">Ask</button>
+
+  <p id="output"></p>
+
+  <script>
+    async function askAI() {
+      let userInput = document.getElementById("input").value;
+
+      document.getElementById("output").innerText = "Thinking...";
+
+      let res = await fetch("YOUR_OPENGRADIENT_API_URL", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Authorization": "Bearer YOUR_API_KEY"
+        },
+        body: JSON.stringify({
+          prompt: userInput
+        })
+      });
+
+      let data = await res.json();
+
+      document.getElementById("output").innerText =
+        data.response || JSON.stringify(data);
+    }
+  </script>
+
+</body>
+</html>
